@@ -1,0 +1,13 @@
+# Окружение экспериментов (ноутбук eval_absa_colab.ipynb)
+# После первого успешного прогона заменить на точные версии: pip freeze > requirements.txt
+
+transformers>=4.40
+torch>=2.0
+sentence-transformers>=2.6
+setfit>=1.0
+spacy>=3.7
+pandas>=2.0
+scikit-learn>=1.3
+
+# Отдельно, не через pip-пакет (380 МБ), нужно для SetFit ABSA:
+# python -m spacy download en_core_web_lg
