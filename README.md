@@ -89,7 +89,7 @@ aspect_analysis-nlp-web/
 
 **4. Установка зависимостей**
 
-    pip install -r service/requirements.txt
+    pip install -r requirements.txt
 
 **5. Запуск сервера**
 
