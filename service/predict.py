@@ -5,7 +5,7 @@ import json
 
 MODEL_PATH = (
     Path(__file__).resolve().parent.parent
-    / "models"
+    / "service"
     / "absa_baseline_models.joblib"
 )
 
