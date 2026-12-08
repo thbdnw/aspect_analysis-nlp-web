@@ -98,7 +98,7 @@ aspect_analysis-nlp-web/
 
 **5. Запуск сервера**
 
-    python -m uvicorn service.main:app --reload
+    python -m uvicorn main:app --reload
 
 После запуска сервис будет доступен по следующим адресам:
 
