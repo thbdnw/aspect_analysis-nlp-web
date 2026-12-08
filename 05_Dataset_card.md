@@ -19,13 +19,13 @@
 
 | Поле | Тип | Описание |
 |---|---|---|
-| `text` | строка | текст отзыва |
-| `aspect_term` | строка | фрагмент, по которому определяется аспект |
-| `aspect_category` | строка | аспект: `Инфраструктура`, `Персонал`, `Стоимость`, `Навигация`, `Общее впечатление` |
-| `aspect_polarity` | строка | тональность фрагмента: `positive`, `negative`, `neutral` |
-| `sentence_polarity` | строка | общая тональность отзыва: `positive`, `negative`, `neutral` |
-| `language` | строка | `ru` / `en` |
-| `source` | строка | источник отзыва: `RABSA`, `HRAST`, `HRAST_RU`, `RABSA_RU`, `synthetic` |
+| `text` | object | текст отзыва |
+| `aspect_term` | object | фрагмент, по которому определяется аспект |
+| `aspect_category` | object | аспект: `Инфраструктура`, `Персонал`, `Стоимость`, `Навигация`, `Общее впечатление` |
+| `aspect_polarity` | object | тональность фрагмента: `positive`, `negative`, `neutral` |
+| `sentence_polarity` | object | общая тональность отзыва: `positive`, `negative`, `neutral` |
+| `language` | object | `ru` / `en` |
+| `source` | object | источник отзыва: `RABSA`, `HRAST`, `HRAST_RU`, `RABSA_RU`, `synthetic` |
 | `original_index` | float | индекс, соединяющий английский оригинал с его русским переводом, чтобы избежать утечки данных при разделении |
 | `pair_id` | float | индекс, соединяющий одинаковые отзывы с разными аспектами, чтобы избежать утечки данных при разделении |
 
