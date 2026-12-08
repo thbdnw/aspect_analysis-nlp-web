@@ -75,6 +75,7 @@ aspect_analysis-nlp-web/
 
     git clone https://github.com/thbdnw/aspect_analysis-nlp-web.git
     cd aspect_analysis-nlp-web
+    cd service
 
 **2. Создание виртуального окружения**
 
@@ -82,7 +83,9 @@ aspect_analysis-nlp-web/
 
 **3. Активация виртуального окружения (Windows)**
 
-    .venv\Scripts\activate
+    Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+    .\.venv\Scripts\Activate.ps1
+
 
 **4. Установка зависимостей**
 
