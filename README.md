@@ -42,13 +42,18 @@ aspect_analysis-nlp-web/
 ├── experiments/                # Эксперименты и материалы
 │
 ├── service/
-│   ├── main.py                 # FastAPI-приложение и API
-│   ├── predict.py              # Загрузка модели и предсказания
-│   ├── absa_baseline_models.joblib  # Обученные модели
-│   ├── requirements.txt         # Зависимости Python      
+│   ├── index.html                     # Веб-интерфейс TravelSense
+│   ├── main.py                        # FastAPI-приложение и API
+│   ├── requirements.txt               # Зависимости сервиса
+│   ├── models/
+│   │   └── absa_baseline_models.joblib  # Обученные модели
+│   ├── service/
+│   │   ├── __init__.py
+│   │   └── predict.py                 # Загрузка модели и предсказания
 │   └── static/
-│       ├── index.html          # Веб-интерфейс TravelSense
-│       └── ...                 # Изображения и статические ресурсы
+│       ├── image.png
+│       ├── image_1.png
+│       └── image_2.png
 │
 ├── 01_Карточка_проекта.md
 ├── 02_Обзор_решений.md
